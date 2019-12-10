@@ -1,4 +1,4 @@
-With [v1.1.0](https://github.com/flymke/mark-posts/releases/tag/v1.1.0) of the [Mark Posts Plugin](https://wordpress.org/plugins/mark-posts/) we've implemented the filter `mark_posts_dashboard_query` to allow custom queries on the dashboard widget.
+With 1.1.0 of the [Mark Posts Plugin](https://wordpress.org/plugins/mark-posts/) we've implemented the filter `mark_posts_dashboard_query` to allow custom queries on the dashboard widget.
 
 **Note:** The content of the dashboard widget is cached via the [Transients API](http://codex.wordpress.org/Transients_API)! Make sure to refresh your transients after updating the filter! (This can be done by (re-)saving any post or via a plugin like [Transients Manager](https://wordpress.org/plugins/transients-manager/).)
 

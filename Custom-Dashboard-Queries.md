@@ -15,4 +15,4 @@ function set_custom_dashboard_query( $args ) {
 ```
 
 ## Query Parameters
-In detail information about the available query parameters can be found at [WP Query](http://codex.wordpress.org/Class_Reference/WP_Query)
+In detail information about the available query parameters can be found at [WP Query](http://codex.wordpress.org/Class_Reference/WP_Query).

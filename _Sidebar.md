@@ -1,1 +1,1 @@
-Having questions? Feel free to [raise an issue](https://github.com/hofmannsven/mark-posts/issues?state=open) :)
+Having questions? Feel free to [raise an issue](https://github.com/hofmannsven/mark-posts/issues) :)

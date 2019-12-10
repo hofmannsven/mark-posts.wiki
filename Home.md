@@ -19,4 +19,4 @@ Check the [Reset Custom Post Types](https://github.com/hofmannsven/mark-posts/wi
 ***
 
 ### I'm having issues getting the plugin to work what should I do?
-Always feel free to [raise an issue](https://github.com/hofmannsven/mark-posts/issues/new/choose) on GitHub.
+Always feel free to [raise an issue](https://github.com/hofmannsven/mark-posts/issues) on GitHub.

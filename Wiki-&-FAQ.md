@@ -1,5 +1,3 @@
-## Mark Posts Plugin Wiki & FAQ
-
 ### Can I set specific user roles for specific markers?
 Check the [Custom Marker Limits](https://github.com/hofmannsven/mark-posts/wiki/Custom-Marker-Limits) wiki page for further information.
 

@@ -8,19 +8,23 @@ Restricted markers will only be available to users with **at least** the defined
 
 The filter takes an array with the name of your marker and the depending user capability:
 
-`'marker name' => 'user capability',`
+```php
+'marker name' => 'user capability',
+```
 
 You can add the filter to your themes `functions.php` like this:
 
-    add_filter( 'mark_posts_marker_limit', 'set_custom_marker_limit' );
-    function set_custom_marker_limit() {
-        $marker_limit = array (
-            // 'marker name' => 'user capability',
-            'Final' => 'activate_plugins',
-            'Review' => 'edit_posts'
-        );
-        return $marker_limit;
-    }
+```php
+add_filter( 'mark_posts_marker_limit', 'set_custom_marker_limit' );
+function set_custom_marker_limit() {
+  $marker_limit = [
+    // 'marker name' => 'user capability',
+    'Final' => 'activate_plugins',
+    'Review' => 'edit_posts'
+  ];
+  return $marker_limit;
+}
+```
 
 ## User Roles & Capabilities
 

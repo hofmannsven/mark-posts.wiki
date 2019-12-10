@@ -5,12 +5,14 @@ With 1.1.0 of the [Mark Posts Plugin](https://wordpress.org/plugins/mark-posts/)
 ## Usage
 To display only marked posts with a `post_status` of `draft` that are tagged with `upcoming` one can add the following filter to the `functions.php` of the theme:
 
-    add_filter( 'mark_posts_dashboard_query', 'set_custom_dashboard_query' );
-    function set_custom_dashboard_query( $args ) {
-        $args['post_status'] = array( 'draft' );
-        $args['tag'] = 'upcoming';
-        return $args;
-    }
+```php
+add_filter( 'mark_posts_dashboard_query', 'set_custom_dashboard_query' );
+function set_custom_dashboard_query( $args ) {
+  $args['post_status'] = array( 'draft' );
+  $args['tag'] = 'upcoming';
+  return $args;
+}
+```
 
 ## Query Parameters
 In detail information about the available query parameters can be found at [WP Query](http://codex.wordpress.org/Class_Reference/WP_Query)

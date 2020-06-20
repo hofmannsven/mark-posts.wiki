@@ -1,4 +1,4 @@
-With 1.0.4 of the [Mark Posts Plugin](https://wordpress.org/plugins/mark-posts/) we've implemented the filter `mark_posts_marker_limit` to allow custom marker limits.
+As of version 1.0.4 of the [Mark Posts Plugin](https://wordpress.org/plugins/mark-posts/) we've implemented the filter `mark_posts_marker_limit` to allow custom marker limits.
 
 Restricted markers will only be available to users with **at least** the defined capability.
 

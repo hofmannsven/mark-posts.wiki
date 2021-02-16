@@ -8,7 +8,7 @@ To display only marked posts with a `post_status` of `draft` that are tagged wit
 ```php
 add_filter( 'mark_posts_dashboard_query', 'set_custom_dashboard_query' );
 function set_custom_dashboard_query( $args ) {
-  $args['post_status'] = array( 'draft' );
+  $args['post_status'] = ['draft'];
   $args['tag'] = 'upcoming';
   return $args;
 }

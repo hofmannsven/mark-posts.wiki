@@ -1,3 +1,8 @@
+### How can I display the marker taxonomy terms on my website?
+Check the [Custom Marker Taxonomy Arguments](https://github.com/hofmannsven/mark-posts/wiki/Custom-Marker-Taxonomy-Arguments) wiki page for further information.
+
+***
+
 ### Can I set specific user roles for specific markers?
 Check the [Custom Marker Limits](https://github.com/hofmannsven/mark-posts/wiki/Custom-Marker-Limits) wiki page for further information.
 
